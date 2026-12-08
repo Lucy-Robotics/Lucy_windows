@@ -49,7 +49,8 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 150
     env:
-      LUCY_INSTALL_E2E: C:\Lucy
+      LUCY_INSTALL_E2E: D:\Lucy
+      PIXI_CACHE_DIR: D:\pixi-cache
       LUCY_INSTALL_E2E_SHOTS: C:\lucy-installer-e2e
       LUCY_INSTALL_E2E_BRANCH: ${{ inputs.lucy_ws_branch || 'master' }}
     steps:
